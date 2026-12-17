@@ -16,8 +16,6 @@ This package contains fonts for the Tifinagh script,
 as encoded in unicode.
 
 %prep
-#%setup -c 
-
 rm -rf %{name}-%{version}
 mkdir %{name}-%{version}
 cd %{name}-%{version}
